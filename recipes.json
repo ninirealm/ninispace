@@ -325,6 +325,18 @@
   },
   {
     "id": "rl28",
+    "name": "High Protein Baked Pancake Bowls",
+    "category": "吐司",
+    "difficulty": 2,
+    "rating": 0,
+    "thumb": "",
+    "ingredients": "4 Egg\n200g Greek Yogurt\n1 cup Milk\n1 cup All purpose flour\n2 tsp Sugar\n1/2 tsp Baking Powder",
+    "steps": "Ingredients (Per Bowl):\n1 egg\n50g 0% Plain Greek Yogurt\n¼ cup + 2 tbsp milk (I used lactancia high protein skim)\n¼ cup All purpose flour\n1 Serving of protein powder (I used vanilla cake flavour)\n2 tsp zero calorie sweetener or sweetener of choice (I used splenda)\n1/2 tsp baking powder\nMy Toppings: ½ banana + 1 serving of 70% Dark Chocolate Chips (80cal 1g protein)\nInstructions:\nPreheat oven to 350 degrees\nAdd each ingredient to you oven safe container and mix well\nAdd toppings of choice and gently stir in\nBake for 20-22 minutes\nRemove from oven and let cool\nCover and reheat in microwave when ready to eat",
+    "source": "https://docs.google.com/document/u/0/d/1pto3PcqxpVk5FBQOmH_BGbM4DVs-DEcSBfNn1bdfH0o/mobilebasic",
+    "note": "来自 TheMealDB"
+  },
+  {
+    "id": "rl29",
     "name": "Home-made Mandazi",
     "category": "吐司",
     "difficulty": 1,
@@ -336,7 +348,7 @@
     "note": "菜系：Kenyan（来自 TheMealDB）"
   },
   {
-    "id": "rl29",
+    "id": "rl30",
     "name": "Jamaican Cornmeal Porridge",
     "category": "吐司",
     "difficulty": 3,
@@ -348,7 +360,7 @@
     "note": "菜系：Jamaican（来自 TheMealDB）"
   },
   {
-    "id": "rl30",
+    "id": "rl31",
     "name": "Oatmeal pancakes",
     "category": "吐司",
     "difficulty": 3,
@@ -360,7 +372,7 @@
     "note": "菜系：Venezuela（来自 TheMealDB）"
   },
   {
-    "id": "rl31",
+    "id": "rl32",
     "name": "Rømmegrøt – Norwegian Sour Cream Porridge",
     "category": "吐司",
     "difficulty": 2,
@@ -372,7 +384,7 @@
     "note": "菜系：Norway（来自 TheMealDB）"
   },
   {
-    "id": "rl32",
+    "id": "rl33",
     "name": "Salmon Eggs Eggs Benedict",
     "category": "吐司",
     "difficulty": 3,
@@ -384,7 +396,7 @@
     "note": "菜系：United States（来自 TheMealDB）"
   },
   {
-    "id": "rl33",
+    "id": "rl34",
     "name": "Smoked Haddock Kedgeree",
     "category": "吐司",
     "difficulty": 4,
@@ -396,7 +408,7 @@
     "note": "菜系：India（来自 TheMealDB）"
   },
   {
-    "id": "rl34",
+    "id": "rl35",
     "name": "Torrijas",
     "category": "吐司",
     "difficulty": 3,
@@ -408,7 +420,7 @@
     "note": "来自 TheMealDB"
   },
   {
-    "id": "rl35",
+    "id": "rl36",
     "name": "Torrijas with sherry",
     "category": "吐司",
     "difficulty": 3,
@@ -418,18 +430,6 @@
     "steps": "step 1\nIn a wide, shallow bowl, beat the eggs with the cream, milk, golden caster sugar and sherry. Cut each slice of bread in two and dip them into the egg mix, turning to make sure they get a good coating on either side. Soak bread in egg mixture for 10 mins to absorb the liquid (carefully turn them over from time to time and make sure they don’t get too soggy).\nstep 2\nHeat 1½ tbsp olive oil in a large frying pan and cook the bread for about 3 mins on each side until dark golden and crisp on the edge. Keep the slices warm in a low oven as you cook the rest.\nstep 3\nDivide the torrijas between plates and dust with the icing sugar. Serve with crème fraîche or Greek yogurt on the side.",
     "source": "https://www.bbcgoodfood.com/recipes/torrijas-sherry",
     "note": "菜系：Spanish（来自 TheMealDB）"
-  },
-  {
-    "id": "rl36",
-    "name": "Ugali – Kenyan cornmeal",
-    "category": "吐司",
-    "difficulty": 1,
-    "rating": 0,
-    "thumb": "https://www.themealdb.com/images/media/meals/smoa3h1762341142.jpg",
-    "ingredients": "2 cups Water\n1 1/2 cups White Cornmeal",
-    "steps": "Bring the water to a boil in a medium saucepan.\nReduce the heat to low, and stirring constantly with a whisk, slowly add the cornmeal to the boiling water. The ugali will begin to thicken quite quickly.\nContinue cooking on low heat, stirring constantly with a sturdy wooden spoon, until the ugali begins to pull away from the sides of the pan, hold together, and takes on the aroma of roasted corn. Turn it out immediately onto a serving plate. If you would like, using a spoon or spatula, quickly shape it into a thick disk or round.\nThe ugali will continue to firm as it cools and will be thick enough to cut with a knife (similar to firm polenta).",
-    "source": "https://tasteoftheplace.com/ugali-kenyan-cornmeal/",
-    "note": "菜系：Kenyan（来自 TheMealDB）"
   },
   {
     "id": "rl37",
